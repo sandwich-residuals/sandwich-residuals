@@ -1,4 +1,4 @@
-# Sandwich-Residuals: Parameter-Efficient Test-time Adaptation of World Models
+# [Sandwich-Residuals: Parameter-Efficient Test-time Adaptation of World Models](https://sandwich-residuals.github.io/)
 
 Sandwich-Residuals adapts a pretrained latent world model to test-time distribution shifts
 while keeping every pretrained weight frozen. Small residual modules around the predictor
