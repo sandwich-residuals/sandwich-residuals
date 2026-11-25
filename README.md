@@ -18,7 +18,8 @@ conda activate ts
 
 Download the AdaJEPA [checkpoints and eval data](https://drive.google.com/drive/folders/11IVDIrVDU6W47txR_ku1RkhRUj9F4ybs?usp=sharing)
 and the [Medium Maze data](https://drive.google.com/drive/folders/1qbPO9MK7LwX2GBQq-fP_xXoy82wYlkde?usp=sharing)
-into `checkpoints/` and `data/`.
+into `checkpoints/` and `data/`. The Medium Maze archive unpacks to `point_maze_medium_states/`;
+rename it to `data/point_maze_medium/`.
 
 ## Running
 

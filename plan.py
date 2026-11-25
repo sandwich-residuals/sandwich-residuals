@@ -281,11 +281,12 @@ class PlanWorkspace:
             return
 
         if self.goal_source in {"random_state", "hard"}:
-            # update env config from val trajs
-            observations, states, actions, env_info = (
-                self.sample_traj_segment_from_dset(traj_len=2)
-            )
-            self.env.update_env(env_info)
+            # update env config from val trajs; 'hard' (point maze) needs no dataset frames
+            if self.goal_source == "random_state":
+                observations, states, actions, env_info = (
+                    self.sample_traj_segment_from_dset(traj_len=2)
+                )
+                self.env.update_env(env_info)
 
             # sample random states
             rand_init_state, rand_goal_state = self._sample_init_goal_states()
